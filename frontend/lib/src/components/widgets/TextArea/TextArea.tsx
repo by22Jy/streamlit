@@ -165,7 +165,7 @@ const TextArea: FC<Props> = ({
     updateScrollHeight,
   } = useTextInputAutoExpand({
     textareaRef,
-    dependencies: [element.placeholder],
+    dependencies: [element.placeholder, uiValue],
   })
 
   const commitWidgetValue = useCallback((): void => {
